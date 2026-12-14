@@ -1,0 +1,9 @@
+name = "autorank"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "autorank"
+database_id = "3a23477f-c9bb-4015-b1c2-4f0c9828a77e"
+migrations_dir = "migrations"
